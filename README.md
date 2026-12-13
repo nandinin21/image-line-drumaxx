@@ -66,3 +66,4 @@ Drumaxx follows the host tempo when used as a plugin, so its pattern stays locke
 Drumaxx is a product of Image Line. Windows and VST are trademarks of their respective owners. This page is an unofficial quick-start reference and is not affiliated with Image Line.
 
 <!-- m:e97283e99a -->
+
